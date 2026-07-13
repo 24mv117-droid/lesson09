@@ -1,18 +1,18 @@
-import './style.css';
+import "./style.css";
 
 // ============================================================
 // ここを自分の情報に書き換えてください
 // ============================================================
 
 const oshi = {
-  name: 'David Lynch',
-  catchcopy: '夢と悪夢の境界線を歩く映像作家。',
+  name: "シカノシンプ",
+  catchcopy: "馬鹿馬鹿しくて笑えるコント師。",
   description:
-    'デイヴィッド・リンチ（1946-2025）はアメリカの映画監督・芸術家。「ブルーベルベット」「マルホランド・ドライブ」「ツイン・ピークス」などで知られ、難解でシュールな映像表現でカルト的な支持を集めた。映画にとどまらず絵画・写真・音楽など多方面で活動し、TM瞑想の普及にも情熱を注いだ。',
+    "シカノシンプは、吉本興業（大阪本社）所属のお笑いコンビ。2022年結成。NSC大阪校43期生。主にコント師。よしもと漫才劇場を中心に活動している。第15回ytv漫才新人賞 決定戦準優勝。",
   imageUrl:
-    'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/David_Lynch_%282011%29.jpg/800px-David_Lynch_%282011%29.jpg',
-  genre: 'Film / Art',
-  since: '1977',
+    "https://profile.yoshimoto.co.jp/assets/data/profile/9912/7a28293623a16ab1b67f7abcb523a2e6b86a276f.jpg",
+  genre: "芸人",
+  since: "2022",
 };
 
 type Point = {
@@ -22,16 +22,16 @@ type Point = {
 
 const points: Point[] = [
   {
-    label: '映像',
-    text: '夢の論理で展開する独自のビジュアル言語。説明できないのに忘れられない場面を生み出す。',
+    label: "演技力",
+    text: "二人とも演技力が高く、どのような役でもこなせるため、どのネタを見ても違和感なくコントの世界観に入り込むことができる。",
   },
   {
-    label: '音楽',
-    text: 'アンジェロ・バダラメンティとの長年のコラボレーション。音楽と映像が一体となって不安と美しさを作り出す。',
+    label: "ラジオ",
+    text: "ラジオで垣間見える二人の仲の良さが魅力。兄弟のようなテンポの良い掛け合いが面白い。",
   },
   {
-    label: '多才',
-    text: '映画監督にとどまらず画家・写真家・音楽家としても活動。あらゆる表現を通じて内なる世界を外に出し続けた。',
+    label: "二刀流",
+    text: "主にコントをやっているが、実は漫才も面白い。コント師ならではの漫才が見れるのが特徴。",
   },
 ];
 
@@ -42,10 +42,26 @@ type Item = {
 };
 
 const picks: Item[] = [
-  { title: 'イレイザーヘッド', year: '1977', note: 'デビュー作にして既にリンチ・ワールドが全開。' },
-  { title: 'ブルーベルベット', year: '1986', note: '郊外の美しさの裏に潜む暗闇を描く代表作。' },
-  { title: 'マルホランド・ドライブ', year: '2001', note: '夢と現実が交錯するハリウッド・ノワール。カンヌ監督賞受賞。' },
-  { title: 'ツイン・ピークス', year: '1990', note: 'TVドラマの概念を変えた伝説的シリーズ。' },
+  {
+    title: "悩み",
+    year: "2026",
+    note: "ボケの北川の顔芸で笑ってしまうネタ。",
+  },
+  {
+    title: "合唱部",
+    year: "2023",
+    note: "シカノシンプといえばこのコント。",
+  },
+  {
+    title: "ファストフード店",
+    year: "2025",
+    note: "コント師ならではの漫才ネタ。",
+  },
+  {
+    title: "弁当の名前会議",
+    year: "2025",
+    note: "下ネタ連発でくだらなくて笑えるネタ。",
+  },
 ];
 
 // ============================================================
@@ -62,7 +78,9 @@ function Hero() {
         </div>
       )}
       <div className="hero-content">
-        <p className="hero-genre">{oshi.genre} · since {oshi.since}</p>
+        <p className="hero-genre">
+          {oshi.genre} · since {oshi.since}
+        </p>
         <h1 className="hero-name">{oshi.name}</h1>
         <p className="hero-catchcopy">{oshi.catchcopy}</p>
       </div>
